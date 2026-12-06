@@ -34,7 +34,7 @@
 
 ## Performance Metrics
 
-[View the complete model comparison table](model_comparison.csv)
+[View the complete model comparison table](drawdown_comparison.png)
 
 ## Research Focus
 

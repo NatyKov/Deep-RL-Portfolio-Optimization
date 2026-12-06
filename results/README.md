@@ -22,7 +22,7 @@
 
 ## Maximum Drawdown Comparison
 
-![Maximum Drawdown](max_drawdown.png)
+![Maximum Drawdown](drawdown_comparison.png)
 
 ## Total Return Comparison
 

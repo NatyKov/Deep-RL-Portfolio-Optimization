@@ -20,10 +20,6 @@
 
 ![Sharpe Ratio](sharp_ratio.png)
 
-## Drawdown Analysis
-
-![Drawdown Comparison](drawdown_comparison.png)
-
 ## Maximum Drawdown Comparison
 
 ![Maximum Drawdown](max_drawdown.png)

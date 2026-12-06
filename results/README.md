@@ -18,7 +18,7 @@
 
 ## Sharpe Ratio Comparison
 
-![Sharpe Ratio](sharpe_ratio.png)
+![Sharpe Ratio](results/sharp_ratio.png)
 
 ## Drawdown Analysis
 

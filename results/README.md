@@ -1,22 +1,45 @@
 # Experimental Results
 
-This directory contains the performance evaluation of Deep Reinforcement Learning models for financial portfolio optimization.
+## Experimental Setup
 
-## Model Comparison
+- Initial portfolio value: $100,000
+- Backtesting horizon: 200 simulation steps
+- Market simulation: Markov Regime Switching
+- Price dynamics: Geometric Brownian Motion (GBM)
+- Strategies: Optimized PPO, Standard A2C, and Buy & Hold
 
-- Proximal Policy Optimization (PPO)
-- Advantage Actor-Critic (A2C)
-- Buy & Hold baseline
+## Portfolio Backtesting
 
-## Performance Evaluation
+![Portfolio Backtest](portfolio_backtest.png)
 
-Suggested evaluation metric:
-- Sharpe Ratio
+## Cumulative Returns
 
+![Cumulative Returns](cumulative_returns.png)
 
-## Research Objectives
+## Sharpe Ratio Comparison
 
-- Evaluate portfolio optimization performance.
-- Compare reinforcement learning agents against traditional investment strategies.
-- Analyze the trade-off between financial returns and risk.
-- Assess the effectiveness of hyperparameter optimization.
+![Sharpe Ratio](sharpe_ratio.png)
+
+## Drawdown Analysis
+
+![Drawdown Comparison](drawdown_comparison.png)
+
+## Maximum Drawdown Comparison
+
+![Maximum Drawdown](max_drawdown.png)
+
+## Total Return Comparison
+
+![Total Return](total_return.png)
+
+## Performance Metrics
+
+[View the complete model comparison table](model_comparison.csv)
+
+## Research Focus
+
+The experimental evaluation investigates the trade-off between portfolio returns, risk-adjusted performance, and downside risk under simulated market conditions.
+
+## Limitations
+
+The results are based on synthetic financial market simulations and do not establish performance in real-world financial markets. Further evaluation across multiple random seeds and market scenarios is required.

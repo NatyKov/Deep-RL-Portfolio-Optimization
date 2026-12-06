@@ -32,9 +32,6 @@
 
 ![Total Return](total_return.png)
 
-## Performance Metrics
-
-[View the complete model comparison table](drawdown_comparison.png)
 
 ## Research Focus
 

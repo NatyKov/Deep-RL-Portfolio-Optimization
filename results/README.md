@@ -1,38 +1,113 @@
 # Experimental Results
 
-## Experimental Setup
+## 1. Experimental Setup
+
+This section presents the experimental evaluation of Deep Reinforcement Learning (DRL) algorithms for financial portfolio optimization under simulated market conditions.
+
+The experiment compares three investment strategies:
+
+- **Optimized PPO** – Proximal Policy Optimization with Optuna hyperparameter optimization.
+- **Standard A2C** – Advantage Actor-Critic.
+- **Buy & Hold** – Traditional benchmark investment strategy.
+
+### Simulation Environment
 
 - Initial portfolio value: $100,000
-- Backtesting horizon: 200 simulation steps
-- Market simulation: Markov Regime Switching
-- Price dynamics: Geometric Brownian Motion (GBM)
-- Strategies: Optimized PPO, Standard A2C, and Buy & Hold
+- Simulation horizon: 200 steps
+- Market dynamics: Markov Regime Switching
+- Asset price simulation: Geometric Brownian Motion (GBM)
+- Transaction cost modeling
+- Custom reinforcement learning environment
 
-## Portfolio Backtesting
+---
 
-![Portfolio Backtest](portfolio_backtest.png)
+## 2. Portfolio Backtesting
 
-## Cumulative Returns
+Comparison of portfolio values over time under simulated market conditions.
+
+![Portfolio Backtesting](portfolio_backtest.png)
+
+---
+
+## 3. Cumulative Returns
+
+Comparison of cumulative portfolio returns across the three investment strategies throughout the simulation period.
 
 ![Cumulative Returns](cumulative_returns.png)
 
-## Sharpe Ratio Comparison
+---
 
-![Sharpe Ratio](sharp_ratio.png)
+## 4. Sharpe Ratio Comparison
 
-## Maximum Drawdown Comparison
+The Sharpe Ratio measures risk-adjusted returns, providing insight into the relationship between investment performance and portfolio volatility.
 
-![Maximum Drawdown](drawdown_comparison.png)
+A higher Sharpe Ratio indicates better risk-adjusted performance.
 
-## Total Return Comparison
+![Sharpe Ratio Comparison](sharpe_ratio.png)
 
-![Total Return](total_return.png)
+---
 
+## 5. Drawdown Analysis
 
-## Research Focus
+Drawdown analysis evaluates the decline in portfolio value relative to its previous peak throughout the simulation period.
 
-The experimental evaluation investigates the trade-off between portfolio returns, risk-adjusted performance, and downside risk under simulated market conditions.
+![Drawdown Comparison](drawdown_comparison.png)
 
-## Limitations
+---
 
-The results are based on synthetic financial market simulations and do not establish performance in real-world financial markets. Further evaluation across multiple random seeds and market scenarios is required.
+## 6. Maximum Drawdown Comparison
+
+Maximum Drawdown measures the largest peak-to-trough decline in portfolio value, providing an indication of downside risk.
+
+![Maximum Drawdown](max_drawdown.png)
+
+---
+
+## 7. Total Return Comparison
+
+Comparison of the overall percentage return achieved by each investment strategy at the end of the simulation.
+
+![Total Return Comparison](total_return.png)
+
+---
+
+## 8. Performance Metrics and Experimental Data
+
+The complete experimental results are available in the following files:
+
+| File | Description |
+|---|---|
+| [Model Performance Comparison](model_comparison.csv) | Comparative performance and risk metrics |
+| [Daily Trading History](daily_trading_history.csv) | Portfolio values and cumulative returns throughout the simulation |
+| [Complete Research Results – Excel](RL_Trading_Project_Results.xlsx) | Comprehensive experimental data and performance metrics |
+
+### Evaluation Metrics
+
+- Initial Portfolio Value
+- Final Portfolio Value
+- Total Return
+- Cumulative Returns
+- Annualized Sharpe Ratio
+- Maximum Drawdown
+
+---
+
+## 9. Research Insights
+
+The comparative analysis focuses on:
+
+- Evaluating the effectiveness of Deep Reinforcement Learning for portfolio optimization.
+- Assessing risk-adjusted performance.
+- Analyzing the trade-off between financial returns and downside risk.
+- Evaluating hyperparameter optimization.
+- Comparing adaptive reinforcement learning strategies against a traditional Buy & Hold benchmark.
+
+Portfolio performance should be evaluated using multiple metrics rather than total return alone.
+
+---
+
+## 10. Research Limitations
+
+The experimental results are based on synthetic financial market simulations. Further evaluation using historical market data, multiple random seeds, and different market conditions is required to assess model robustness and generalization.
+
+The project was developed for academic and research purposes and does not constitute investment advice.

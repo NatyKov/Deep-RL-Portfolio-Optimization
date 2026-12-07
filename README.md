@@ -15,13 +15,14 @@
 A research project exploring Deep Reinforcement Learning
 (DRL) for financial portfolio optimization, algorithmic
 trading, and risk management.
-# Portfolio Optimization Using Deep Reinforcement Learning
 
-## Project Overview
+## System Architecture and Research Workflow
 
-A research project exploring Deep Reinforcement Learning (DRL) for financial portfolio optimization, algorithmic trading, and risk management.
+The system integrates stochastic financial market simulation,
+a custom Gymnasium trading environment, Deep Reinforcement
+Learning agents, and Optuna hyperparameter optimization.
 
-The project includes the independent design and implementation of a custom financial simulation environment, development and optimization of reinforcement learning agents, and comparative evaluation against a traditional Buy & Hold strategy.
+![System Architecture](images/system_architecture.png)
 
 ## Technologies
 

@@ -1,0 +1,4 @@
+Strategy,Initial_Value_$,Final_Value_$,Total_Return_%,Sharpe_Ratio,Max_Drawdown_%
+Optimized PPO,100000,105918.5624,5.9186,0.6563,-12.9445
+Standard A2C,100000,101647.6477,1.6476,0.2463,-16.2281
+Buy & Hold,100000,107053.6831,7.0537,0.5975,-16.8585

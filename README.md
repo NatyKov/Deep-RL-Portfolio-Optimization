@@ -1,5 +1,22 @@
 # Portfolio Optimization Using Deep Reinforcement Learning
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Stable Baselines3](https://img.shields.io/badge/Stable_Baselines3-168AAD?style=for-the-badge)
+![Optuna](https://img.shields.io/badge/Optuna-2563EB?style=for-the-badge)
+![Gymnasium](https://img.shields.io/badge/Gymnasium-16A34A?style=for-the-badge)
+![Deep RL](https://img.shields.io/badge/Deep_Reinforcement_Learning-7C3AED?style=for-the-badge)
+![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+
+## Project Overview
+
+A research project exploring Deep Reinforcement Learning
+(DRL) for financial portfolio optimization, algorithmic
+trading, and risk management.
+# Portfolio Optimization Using Deep Reinforcement Learning
+
 ## Project Overview
 
 A research project exploring Deep Reinforcement Learning (DRL) for financial portfolio optimization, algorithmic trading, and risk management.

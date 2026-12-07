@@ -2,52 +2,155 @@
 
 ## Project Overview
 
-This research project explores the application of Deep Reinforcement Learning (DRL) to financial portfolio optimization and algorithmic trading.
+A research project exploring Deep Reinforcement Learning (DRL) for financial portfolio optimization, algorithmic trading, and risk management.
 
-A custom financial simulation environment was independently designed and implemented to train and evaluate reinforcement learning agents, focusing on portfolio performance and risk management.
-
-## Methodology
-
-- Design and implementation of a custom financial simulation environment.
-- Development and training of Deep Reinforcement Learning models.
-- Implementation of Proximal Policy Optimization (PPO).
-- Implementation of Advantage Actor-Critic (A2C).
-- Hyperparameter optimization using Optuna.
-- Comparative evaluation against a traditional Buy & Hold strategy.
-- Analysis of financial returns and risk-related performance metrics.
-
-## Models
-
-| Model | Description |
-|---|---|
-| PPO | Proximal Policy Optimization |
-| A2C | Advantage Actor-Critic |
-| Buy & Hold | Traditional investment strategy used as a baseline |
+The project includes the independent design and implementation of a custom financial simulation environment, development and optimization of reinforcement learning agents, and comparative evaluation against a traditional Buy & Hold strategy.
 
 ## Technologies
 
 - Python
 - PyTorch
 - Stable-Baselines3
+- Gymnasium
 - Optuna
+- NumPy
+- Pandas
+- Matplotlib
 - Google Colab
 
-## Research Results
+## Research Objectives
 
-The experimental evaluation demonstrated the potential of Deep Reinforcement Learning to improve portfolio performance and risk management within a simulated financial environment.
+- Develop a custom financial simulation environment.
+- Implement and evaluate Deep Reinforcement Learning algorithms.
+- Optimize model hyperparameters using Optuna.
+- Simulate dynamic financial market conditions.
+- Evaluate portfolio returns and risk-adjusted performance.
+- Compare reinforcement learning strategies against a traditional investment benchmark.
 
-## Research Paper
+## Methodology
 
-[Read the research paper](paper/Deep_RL_Algorithmic_Trading_Report.pdf)
+### Financial Simulation Environment
 
-## Implementation
+- Markov Regime Switching
+- Geometric Brownian Motion (GBM)
+- Bull and Bear market simulation
+- Transaction cost modeling
+- Portfolio management
+- Custom reinforcement learning environment
 
-[View the notebooks](notebooks/RL_trading.ipynb)
+### Reinforcement Learning Models
+
+| Model | Description |
+|---|---|
+| Optimized PPO | Proximal Policy Optimization with hyperparameter optimization |
+| Standard A2C | Advantage Actor-Critic |
+| Buy & Hold | Traditional investment benchmark |
+
+### Model Optimization
+
+Hyperparameter optimization using Optuna to improve reinforcement learning model performance.
+
+### Performance Evaluation
+
+- Total Return
+- Cumulative Returns
+- Annualized Sharpe Ratio
+- Maximum Drawdown
+- Portfolio Value
+
+---
 
 ## Experimental Results
 
-[View the performance evaluation and results](results/sharp_ratio.png)
+### Portfolio Backtesting Under Markov Regime Switching
+
+Comparison of portfolio performance under simulated Bull and Bear market regimes.
+
+![Portfolio Backtesting](results/portfolio_backtest.png)
+
+### Cumulative Returns
+
+Comparison of cumulative returns throughout the simulation period.
+
+![Cumulative Returns](results/cumulative_returns.png)
+
+### Sharpe Ratio Comparison
+
+Evaluation of risk-adjusted portfolio performance.
+
+![Sharpe Ratio](results/sharpe_ratio.png)
+
+### Maximum Drawdown Comparison
+
+Comparison of the largest peak-to-trough portfolio decline across investment strategies.
+
+![Maximum Drawdown](results/max_drawdown.png)
+
+### Total Return Comparison
+
+Comparison of overall portfolio returns.
+
+![Total Return](results/total_return.png)
+
+### Drawdown Analysis
+
+Evaluation of downside risk throughout the simulation period.
+
+![Drawdown Analysis](results/drawdown_comparison.png)
+
+---
+
+## Detailed Experimental Results
+
+| Resource | Description |
+|---|---|
+| [Experimental Results](results/README.md) | Complete experimental analysis and visualizations |
+| [Model Comparison](results/model_comparison.csv) | Comparative performance metrics |
+| [Daily Trading History](results/daily_trading_history.csv) | Portfolio values and cumulative returns |
+| [Complete Results – Excel](results/RL_Trading_Project_Results.xlsx) | Comprehensive experimental data |
+
+## Research Paper
+
+[Read the Research Paper](paper/)
+
+## Source Code
+
+[View Google Colab Notebooks](notebooks/)
+
+## Repository Structure
+
+```text
+Portfolio-Optimization/
+├── paper/
+├── notebooks/
+├── results/
+├── requirements.txt
+└── README.md
+```
+
+## Installation
+
+Clone the repository and install the required Python dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Open the notebook in Google Colab or Jupyter Notebook and execute the cells sequentially.
+
+## Key Research Contributions
+
+- Independent development of a custom financial simulation environment.
+- Application of Deep Reinforcement Learning to portfolio optimization.
+- Integration of stochastic financial market modeling.
+- Hyperparameter optimization and comparative model evaluation.
+- Quantitative analysis of portfolio returns and downside risk.
+- Structured experimental analysis and result visualization.
+
+## Research Limitations
+
+The experimental results are based on synthetic financial market simulations. Further evaluation using historical market data, multiple random seeds, and diverse market conditions is required to assess model robustness and generalization.
 
 ## Disclaimer
 
-This project was developed for academic and research purposes. Experimental results are based on financial simulations and do not guarantee future investment performance.
+This project was developed for academic and research purposes and does not constitute financial or investment advice.
